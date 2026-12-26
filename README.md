@@ -72,3 +72,4 @@ The agent:
 3. Explains the expected solution
 
 It is currently configured to analyze issues without modifying repository code.
+run it python -m google.adk.cli web
