@@ -39,7 +39,6 @@ Install dependencies:
 
 ```powershell
 pip install -r requirements.txt
-pip install google-adk
 ```
 
 Create a `.env` file in the project root:
@@ -59,7 +58,7 @@ python kj.py
 ## Run the Issue Analyzer Agent
 
 ```powershell
-adk web
+python -m google.adk.cli web
 ```
 
 Select `issue_analyzer` from the ADK interface, then enter details from a GitHub issue.
