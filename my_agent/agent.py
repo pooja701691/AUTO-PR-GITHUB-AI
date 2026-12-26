@@ -10,7 +10,7 @@ load_dotenv(Path(__file__).with_name(".env"))
 
 root_agent = Agent(
     name="issue_analyzer",
-    model="gemini-2.5-flash",
+    model="gemini-3.5-flash",
 
     description=(
         "An AI agent that fetches and analyzes GitHub issues."
