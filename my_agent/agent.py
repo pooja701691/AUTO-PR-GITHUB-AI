@@ -3,6 +3,7 @@ from pathlib import Path
 from dotenv import load_dotenv
 
 from google.adk.agents import Agent
+from google.adk.models.lite_llm import LiteLlm
 from .github_tools import get_github_issue
 
 # Load .env from this folder
@@ -10,7 +11,7 @@ load_dotenv(Path(__file__).with_name(".env"))
 
 root_agent = Agent(
     name="issue_analyzer",
-    model="gemini-3.5-flash",
+    model=LiteLlm(model="groq/openai/gpt-oss-20b"),
 
     description=(
         "An AI agent that fetches and analyzes GitHub issues."

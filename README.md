@@ -5,8 +5,8 @@ An experimental Python project for analyzing GitHub issues and generating AI-pow
 ## Features
 
 - Google ADK `issue_analyzer` agent for understanding GitHub issues
-- Gemini model integration
-- LangChain example using the Gemini OpenAI-compatible API
+- Groq model integration
+- LangChain example using the Groq OpenAI-compatible API
 
 ## Project Structure
 
@@ -23,7 +23,8 @@ An experimental Python project for analyzing GitHub issues and generating AI-pow
 ## Requirements
 
 - Python 3.10 or later
-- A Google Gemini API key
+- A Groq API key
+- A GitHub token
 - Git
 
 ## Setup
@@ -44,7 +45,8 @@ pip install -r requirements.txt
 Create a `.env` file in the project root:
 
 ```dotenv
-GEMINI_API_KEY=your_gemini_api_key
+GROQ_API_KEY=your_groq_api_key
+GITHUB_TOKEN=your_github_token
 ```
 
 Do not commit the `.env` file. It is already ignored by Git.
