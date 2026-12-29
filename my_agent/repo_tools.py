@@ -65,3 +65,58 @@ def clone_github_repo(owner: str, repo_name: str) -> dict:
             "status": "error",
             "message": str(error)
         }
+
+from pathlib import Path
+
+def explore_repository(repo_path: str) -> dict:
+    """
+    Explore the cloned repository and collect its file structure.
+    """
+
+    try:
+        path = Path(repo_path).resolve()
+
+        if not path.exists() or not path.is_dir():
+            return {
+                "status": "error",
+                "message": "Repository path does not exist."
+            }
+
+        files = []
+
+        ignored_dirs = {
+            ".git",
+            "node_modules",
+            "__pycache__",
+            ".venv",
+            "venv",
+            "dist",
+            "build"
+        }
+
+        for file in path.rglob("*"):
+
+            if any(part in ignored_dirs for part in file.parts):
+                continue
+
+            if file.is_file():
+                files.append({
+                    "file_name": file.name,
+                    "file_path": str(file.relative_to(path))
+                })
+
+        return {
+            "status": "success",
+            "repository_path": str(path),
+            "total_files": len(files),
+            "files": files
+        }
+
+    except Exception as error:
+        return {
+            "status": "error",
+            "message": str(error)
+        }
+result = explore_repository("workspaces/react")
+
+print(result)

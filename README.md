@@ -5,6 +5,7 @@ An experimental Python project for analyzing GitHub issues and generating AI-pow
 ## Features
 
 - Google ADK `issue_analyzer` agent for understanding GitHub issues
+- Recent AI news lookup through Google News RSS
 - Groq model integration
 - LangChain example using the Groq OpenAI-compatible API
 
