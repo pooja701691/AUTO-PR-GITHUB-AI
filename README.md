@@ -34,6 +34,10 @@ flowchart TD
     A --> O[Structured Issue Analysis]
 ```
 
+### Workflow Diagram
+
+![AutoPR AI workflow diagram](assets/autopr-workflow.png)
+
 ## Technology Stack
 
 | Technology | Purpose |
