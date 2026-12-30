@@ -22,9 +22,6 @@ flowchart TD
     A -->|Analyze issue| G[GitHub Tools]
     G -->|Fetch issue and comments| GH[(GitHub API)]
 
-    A -->|Fetch news| N[AI News Tool]
-    N --> RSS[(Google News RSS)]
-
     A -->|Optional repository inspection| R[Repository Tools]
     R --> C[Clone Repository]
     C --> E[Explore Repository]
